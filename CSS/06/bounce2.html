@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+     <style>
+      .ball {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        background-color: red;
+
+        animation-name: bounce;
+        animation-duration: 5s;
+        animation-iteration-count: infinite;
+      }
+
+      @keyframes bounce {
+        0% {
+          opacity: 1;
+          background-color: red;
+          transform: translateY(0);
+        }
+
+        10% {
+          opacity: 0.5;
+          background-color: tomato;
+          transform: translateY(200px) translateX(0px);
+          box-shadow: 2px 8px 2px black;
+        }
+
+         20% {
+          opacity: 0.5;
+          background-color: rgb(83, 71, 255);
+          transform: translateY(100px) translateX(100px);
+        }
+
+         30% {
+          opacity: 0.5;
+          background-color: rgb(91, 2, 244);
+          transform: translateY(200px) translateX(200px);
+          box-shadow: 2px 8px 2px black;
+        }
+
+         40% {
+          opacity: 0.5;
+          background-color: rgb(118, 244, 104);
+          transform: translateY(100px) translateX(300px);
+        }
+
+         50% {
+          opacity: 0.5;
+          background-color: rgb(9, 111, 4);
+          transform: translateY(200px) translateX(400px);
+          box-shadow: 2px 8px 2px black;
+        }
+
+        60% {
+          opacity: 0.5;
+          background-color: rgb(95, 228, 243);
+          transform: translateY(100px) translateX(500px);
+          
+        }
+
+         70% {
+          opacity: 0.5;
+          background-color: rgb(22, 15, 214);
+          transform: translateY(200px) translateX(600px);
+          box-shadow: 2px 8px 2px black;
+        }
+
+         80% {
+          opacity: 0.5;
+          background-color: rgb(229, 102, 172);
+          transform: translateY(100px) translateX(700px);
+          
+        }
+
+         90% {
+          opacity: 0.5;
+          background-color: rgb(237, 161, 19);
+          transform: translateY(200px) translateX(800px);
+          box-shadow: 2px 8px 2px black;
+        }
+
+         100% {
+          opacity: 0.5;
+          background-color: rgb(218, 238, 42);
+          transform: translateY(100px) translateX(900px);
+        }
+      }
+      
+    </style>
+  </head>
+  <body>
+       <div class="ball"></div>
+  </body>
+</html>

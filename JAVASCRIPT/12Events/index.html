@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn">Add To Cart</button>
+    <p id="myp"></p>
+
+    <script>
+        //Events : Action Performe By User on Webpage
+
+        //1. click
+
+        let button = document.getElementById("btn")  //Button Tag
+        let para = document.getElementById("myp")
+
+        button.addEventListener("click" , function(){
+            para.textContent = "product added to cart"
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            margin-top: 20px;
+            height: 200px;
+            width: 300px;
+            background-color: red;
+        }
+
+        #xyz{
+            height: 300px;
+            width: 300px;
+
+        }
+    </style>
+</head>
+<body>
+ 
+    <input id="inpt" placeholder="search">
+
+    <div id="box">
+        <div id="xyz"></div>
+    </div>
+
+
+    <script>
+         let myinput = document.getElementById("inpt")
+         let box1 = document.getElementById("box")
+         let box2 = document.getElementById("xyz")
+
+
+         //Keyboard Events
+        //  //1. KeyUp
+
+        //  myinput.addEventListener("keyup", function(e){
+        //     console.log("Key Released " , e.key  )
+        //  })
+
+
+        //2. Keydown
+
+        //  myinput.addEventListener("keydown", function(x){
+        //     console.log("Key Preesed " , x.key  )
+        //  })
+
+
+         //3.change - chnage of value in Input
+         //
+
+         myinput.addEventListener("change", function(a){
+            console.log("Change of Input value " , a.target.value  )
+         })
+
+         //4. mouseover
+         box1.addEventListener("mouseover", function(){
+            box1.style.backgroundColor = "green"
+         })
+
+         //5. mouseout
+         box1.addEventListener("mouseout", function(){
+            box1.style.backgroundColor = "yellow"
+         })
+
+
+         //6.scroll and submit
+
+
+    </script>
+</body>
+</html>

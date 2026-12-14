@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="myh">Good Evening</h2>
+    <button onclick="UpdateText()">Update</button>
+
+
+    <div id="mydiv">This is Div</div>
+    <button onclick="updateTag()">Update tag</button>
+
+    <p id="myp">This is Dull Paragaph</p>
+    <button onclick="updateStyle()">Update Style</button>
+
+
+    <ul id="list">
+      <li>Water</li>
+    </ul>
+
+
+    <script>
+        //1. Update Text Content
+
+          function UpdateText(){
+            //Step 1: Select The Element/Tag
+
+          let heading   =   document.getElementById("myh")
+
+          heading.textContent = "Welcome User"
+
+
+          }
+
+
+          //2. Update The Tag
+          function updateTag(){
+            let container = document.getElementById("mydiv")
+
+            // .innerHTML
+       //     container.innerHTML = "<h1>This is Heading</h1>"
+
+       container.innerHTML = `
+       <p>This is Paragapg</p>
+       <button>Login</button>
+       <img src="../../HTML/02GrahicalTag/pexels-aygnedalya-296473942-24513347.jpg" height="100" width="100">
+       <h3>This is Heading</h3>
+       `
+          }
+
+          //3. update Style
+          function updateStyle(){
+            let pqr = document.getElementById("myp")
+
+            pqr.style.color = "red"
+            pqr.style.backgroundColor = "black"
+            pqr.style.textAlign = "center"
+            pqr.textContent = "This is Now New Styled Paragaph"
+          }
+
+
+          //Create Element
+         let list = document.getElementById("list")  //ul Tag
+
+         let listData =    document.createElement("li")
+
+         listData.textContent = "Gym"
+
+         list.appendChild(listData)
+
+
+    </script>
+</body>
+</html>
