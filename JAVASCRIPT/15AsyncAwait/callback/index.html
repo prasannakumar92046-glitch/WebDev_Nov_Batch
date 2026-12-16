@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Asynchoronus Programming
+
+        //Callback : 1. Callback is a function
+      //             2. callback is passed as parameter into another function - (parameter)
+
+
+           function DoHomeWork(subject,callback){
+
+              console.log(`Doing HomeWork for ${subject}`)
+
+              callback() //Calling the callbacj Function
+
+           }
+          DoHomeWork("Maths",  function(){
+              console.log("Call Back Function Working")
+          })
+
+
+    </script>
+</body>
+</html>
