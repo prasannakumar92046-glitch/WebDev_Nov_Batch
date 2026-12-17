@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      async function getMovie(movieName) {
+        //Task - Get The Data of Movie Api
+
+        //MovieAPI
+        //"t" is parameter that will explain that which data want show that only same as title
+        //like t there is multiple parameter that will as specific function on their work also we use "s" parameter to get all results of as title we gave
+        let url = `http://www.omdbapi.com/?t=${movieName}&apikey=649496f3`
+
+        try {
+          //Fetching Data from API
+
+          let res = await fetch(url);
+          let data = await res.json();
+
+          console.log(data);
+
+          if (data.Response === "True") {
+            console.log(` Title : ${data.Title}      `);
+            console.log(` Year : ${data.Year}      `);
+            console.log(` Discription  ${data.Plot} `);
+            console.log(`Image/Poster: ${data.Poster} `);
+          } else {
+            alert("Movie Not Found");
+          }
+        } catch (error) {
+          //Catch Block Will Help us to catch The error
+          console.log("Error Fetching Data", error);
+        }
+      }
+      getMovie("One Piece");
+
+      function extraTask() {
+        console.log("Welcome Everyone To PVR");
+      }
+      extraTask();
+    </script>
+  </body>
+</html>
